@@ -1,0 +1,214 @@
+%-------------------------
+% ATS-Optimized Resume — Danish Irfan
+% Based on: https://github.com/sb2nov/resume
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.1in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure PDF is machine readable / ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small#2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Danish Irfan} \\ \vspace{4pt}
+    \small
+    \href{tel:+923100578781}{+92-310-0578781} $|$
+    \href{mailto:danishuoc@gmail.com}{\underline{danishuoc@gmail.com}} $|$
+    Chakwal, Pakistan \\ \vspace{2pt}
+    \href{https://danishirfan.vercel.app}{\underline{danishirfan.vercel.app}} $|$
+    \href{https://linkedin.com/in/danish-irfan-}{\underline{linkedin.com/in/danish-irfan-}} $|$
+    \href{https://github.com/DanishIrfan1}{\underline{github.com/DanishIrfan1}}
+\end{center}
+
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Backend-focused Full Stack Developer with \textbf{1.5+ years of experience} in \textbf{Python, Django, and React}. Builds scalable \textbf{REST APIs}, real-time systems (\textbf{WebSockets, Django Channels}), and production-grade web platforms; actively exploring \textbf{AI/ML}, \textbf{LangChain}, and \textbf{RAG}-based solutions.
+  }}
+\end{itemize}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Chakwal}{Chakwal, Pakistan}
+      {Bachelor of Computer Science \textnormal{$|$ \textbf{CGPA: 3.59 / 4.00}}}{2020 -- 2024}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Django Developer}{Aug. 2024 -- Present}
+      {QTO House \textnormal{$|$ Full-time, Onsite}}{Lahore, Pakistan}
+      \resumeItemListStart
+        \resumeItem{Led backend of the company website and \textbf{ERP system} using \textbf{Django} and \textbf{Django Channels}, covering end-to-end internal and external business operations with real-time \textbf{WebSocket} support}
+        \resumeItem{Designed \textbf{RESTful APIs} for React frontend and maintained server infrastructure as part-time network administrator}
+        \resumeItem{Delivered scalable, production-ready solutions collaborating with frontend developers and PMs under deadlines}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Full Stack Developer}{Jan. 2023 -- Aug. 2023}
+      {Precise Tech \textnormal{$|$ Internship, Remote}}{Canada}
+      \resumeItemListStart
+        \resumeItem{Built full-stack features using \textbf{Django} and Django Templates for multiple client-facing web platforms}
+        \resumeItem{Applied \textbf{Git} workflows and agile practices alongside senior developers across the full SDLC}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{QTO House Official Website} $|$ \emph{Django REST Framework, React, PostgreSQL, PayPal}}
+          {\href{https://qtohouse.com}{\underline{qtohouse.com}}}
+          \resumeItemListStart
+            \resumeItem{Project posting platform where contractors discover and claim projects; includes integrated \textbf{payment mechanism} and role-based admin controls}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{QTO House Career Portal} $|$ \emph{Django REST Framework, React, PostgreSQL}}
+          {\href{https://career.qtohouse.com.pk}{\underline{career.qtohouse.com.pk}}}
+          \resumeItemListStart
+            \resumeItem{Application portal with structured \textbf{candidate screening and shortlisting} workflows; \textbf{RBAC} dashboard for HR teams to manage postings and pipeline}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{QTO House ERP System} $|$ \emph{Django REST Framework, Django Channels, React, PostgreSQL}}
+          {Locally Deployed}
+          \resumeItemListStart
+            \resumeItem{Comprehensive \textbf{ERP} covering \textbf{attendance}, \textbf{payroll}, \textbf{accounting}, \textbf{ticketing}, \textbf{CRM}, and \textbf{project management} for end-to-end internal and external business flow}
+            \resumeItem{\textbf{WebSockets} (Django Channels) power real-time notifications across all modules}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Freelance Marketplace Platform} $|$ \emph{Django, Django Channels, Bootstrap, PayPal}}
+          {Final Year Project}
+          \resumeItemListStart
+            \resumeItem{Architected multi-stakeholder platform with group hiring, real-time chat, and task management tools}
+            \resumeItem{Integrated \textbf{PayPal} payment gateway and a review/rating system for freelancer--client workflows}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+    \vspace{2pt}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+      \small{\item{\textbf{Additional:} E-Commerce Store (Django, MySQL) $|$ Portfolio Website (React, Tailwind CSS) $|$ Face Recognition App (Python, OpenCV) $|$ AI Language Translator (Python, NLP)}}
+    \end{itemize}
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, JavaScript (ES6+), C/C++, HTML5, CSS3, SQL} \\
+     \textbf{Frameworks \& Libraries}{: Django, Django REST Framework, Django Channels, React, Tailwind CSS, Bootstrap} \\
+     \textbf{Databases \& Caching}{: PostgreSQL, MySQL, Redis} \\
+     \textbf{Tools \& Concepts}{: Git, REST APIs, WebSockets, RBAC, OOP, MVC/MVT, Agile/Scrum, SEO, Postman} \\
+     \textbf{Currently Learning}{: LangChain, Retrieval-Augmented Generation (RAG), Machine Learning}
+    }}
+ \end{itemize}
+
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Freelancing} $|$ DigiSkills -- 2022 \quad $|$ \quad \textbf{Search Engine Optimization (SEO)} $|$ DigiSkills -- 2022
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
