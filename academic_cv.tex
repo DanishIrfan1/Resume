@@ -1,0 +1,247 @@
+%-------------------------
+% Academic CV — Danish Irfan
+% For University Applications & Scholarships
+% Style: Traditional Academic Curriculum Vitae
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting — academic style with bold uppercase headings
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure PDF is machine readable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\cvItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\cvSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\cvProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small#2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\cvSubItem}[1]{\cvItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\cvSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\cvSubHeadingListEnd}{\end{itemize}}
+\newcommand{\cvItemListStart}{\begin{itemize}}
+\newcommand{\cvItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  ACADEMIC CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Danish Irfan} \\ \vspace{6pt}
+    \small
+    Chakwal, Pakistan \\[3pt]
+    \href{tel:+923100578781}{+92-310-0578781} \quad $\cdot$ \quad
+    \href{mailto:danishuoc@gmail.com}{\underline{danishuoc@gmail.com}} \\[2pt]
+    \href{https://danishirfan.vercel.app}{\underline{danishirfan.vercel.app}} \quad $\cdot$ \quad
+    \href{https://linkedin.com/in/danish-irfan-}{\underline{linkedin.com/in/danish-irfan-}} \quad $\cdot$ \quad
+    \href{https://github.com/DanishIrfan1}{\underline{github.com/DanishIrfan1}}
+\end{center}
+
+
+%-----------OBJECTIVE / STATEMENT OF PURPOSE-----------
+\section{Objective}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Motivated Computer Science graduate with a strong academic record (CGPA 3.59/4.00) and 1.5+ years of industry experience in full-stack software development. Seeking admission to a graduate program in Computer Science / Artificial Intelligence to deepen expertise in \textbf{machine learning}, \textbf{natural language processing}, and \textbf{intelligent systems}, with a long-term goal of contributing to applied AI research and building impactful, scalable technology solutions.
+  }}
+\end{itemize}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \cvSubHeadingListStart
+    \cvSubheading
+      {University of Chakwal}{Chakwal, Pakistan}
+      {Bachelor of Science in Computer Science \textnormal{$|$ \textbf{CGPA: 3.59 / 4.00}}}{2020 -- 2024}
+      \cvItemListStart
+        \cvItem{\textbf{Relevant Coursework:} Data Structures \& Algorithms, Object-Oriented Programming, Database Systems, Software Engineering, Operating Systems, Computer Networks, Artificial Intelligence, Machine Learning, Web Technologies, Discrete Mathematics, Linear Algebra, Probability \& Statistics}
+        \cvItem{\textbf{Final Year Project:} Freelance Marketplace Platform — Architected a multi-stakeholder web application featuring group hiring, real-time chat (WebSockets), task management, and integrated PayPal payment processing}
+      \cvItemListEnd
+  \cvSubHeadingListEnd
+
+
+%-----------RESEARCH INTERESTS-----------
+\section{Research Interests}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Artificial Intelligence $\cdot$ Machine Learning $\cdot$ Natural Language Processing $\cdot$ Retrieval-Augmented Generation (RAG) $\cdot$ Large Language Models $\cdot$ Intelligent Information Retrieval $\cdot$ Scalable Software Systems $\cdot$ Human--Computer Interaction
+  }}
+\end{itemize}
+
+
+%-----------ACADEMIC & TECHNICAL PROJECTS-----------
+\section{Academic \& Technical Projects}
+    \cvSubHeadingListStart
+
+      \cvProjectHeading
+          {\textbf{NexusEd — AI-Powered Scholarship Matching Engine} $|$ \emph{Django, LangChain, RAG, PostgreSQL}}
+          {2025 -- Present}
+          \cvItemListStart
+            \cvItem{Developing an intelligent scholarship aggregation platform that uses \textbf{Retrieval-Augmented Generation (RAG)} and vector embeddings to match student profiles with relevant scholarship opportunities}
+            \cvItem{Designing RESTful API architecture with JWT authentication, structured eligibility matching, and automated web scraping pipelines via n8n workflows}
+            \cvItem{Exploring the intersection of \textbf{NLP}, \textbf{information retrieval}, and \textbf{recommendation systems} in the education domain}
+          \cvItemListEnd
+
+      \cvProjectHeading
+          {\textbf{Enterprise Resource Planning (ERP) System} $|$ \emph{Django, Django Channels, React, PostgreSQL}}
+          {2024 -- Present}
+          \cvItemListStart
+            \cvItem{Engineered a comprehensive ERP platform covering attendance, payroll, accounting, ticketing, CRM, and project management modules for end-to-end business process automation}
+            \cvItem{Implemented real-time event-driven architecture using \textbf{WebSockets} (Django Channels) for cross-module live notifications, demonstrating proficiency in \textbf{distributed systems} concepts}
+          \cvItemListEnd
+
+      \cvProjectHeading
+          {\textbf{Freelance Marketplace Platform} $|$ \emph{Django, Django Channels, Bootstrap, PayPal}}
+          {Final Year Project, 2024}
+          \cvItemListStart
+            \cvItem{Architected a multi-stakeholder web platform supporting group hiring workflows, real-time chat, and task management — serving as a capstone demonstration of full-stack and real-time systems design}
+            \cvItem{Integrated third-party payment gateway (PayPal) and a reputation system (reviews/ratings) for freelancer--client trust modeling}
+          \cvItemListEnd
+
+      \cvProjectHeading
+          {\textbf{Career Portal with Candidate Screening} $|$ \emph{Django REST Framework, React, PostgreSQL}}
+          {2024}
+          \cvItemListStart
+            \cvItem{Built an application portal with structured candidate screening and shortlisting workflows; implemented \textbf{Role-Based Access Control (RBAC)} dashboards for HR pipeline management}
+          \cvItemListEnd
+
+      \cvProjectHeading
+          {\textbf{Additional Projects}}{}
+          \cvItemListStart
+            \cvItem{\textbf{Face Recognition Application} — Built using Python and OpenCV; explored computer vision fundamentals}
+            \cvItem{\textbf{AI Language Translator} — Developed using Python and NLP techniques for multilingual text translation}
+            \cvItem{\textbf{E-Commerce Store} — Full-stack web application using Django and MySQL}
+            \cvItem{\textbf{Portfolio Website} — Modern responsive site using React and Tailwind CSS}
+          \cvItemListEnd
+
+    \cvSubHeadingListEnd
+
+
+%-----------PROFESSIONAL EXPERIENCE-----------
+\section{Professional Experience}
+  \cvSubHeadingListStart
+
+    \cvSubheading
+      {Django Developer}{Aug. 2024 -- Present}
+      {QTO House \textnormal{$|$ Full-time, Onsite}}{Lahore, Pakistan}
+      \cvItemListStart
+        \cvItem{Lead backend engineer responsible for designing and implementing scalable web architectures using \textbf{Django}, \textbf{Django REST Framework}, and \textbf{Django Channels} for production-grade systems}
+        \cvItem{Applied software engineering principles including RESTful API design, event-driven architecture, and real-time communication protocols (\textbf{WebSockets}) across multiple enterprise projects}
+        \cvItem{Collaborated in cross-functional teams following Agile methodology; additionally served as part-time network administrator managing server infrastructure}
+      \cvItemListEnd
+
+    \cvSubheading
+      {Full Stack Developer}{Jan. 2023 -- Aug. 2023}
+      {Precise Tech \textnormal{$|$ Internship, Remote}}{Canada}
+      \cvItemListStart
+        \cvItem{Contributed to the development of client-facing web platforms using \textbf{Django} and Django Templates, gaining exposure to professional software development practices and the full SDLC}
+        \cvItem{Applied version control (\textbf{Git}) workflows and agile methodologies under mentorship of senior developers}
+      \cvItemListEnd
+
+  \cvSubHeadingListEnd
+
+
+%-----------TECHNICAL PROFICIENCIES-----------
+\section{Technical Proficiencies}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Python, JavaScript (ES6+), C/C++, SQL, HTML5, CSS3} \\
+     \textbf{Frameworks \& Libraries}{: Django, Django REST Framework, Django Channels, React, LangChain, Bootstrap, Tailwind CSS} \\
+     \textbf{Databases \& Infrastructure}{: PostgreSQL, MySQL, Redis, Docker} \\
+     \textbf{AI / ML Tools}{: LangChain, RAG Pipelines, OpenCV, NumPy, Pandas (exploring)} \\
+     \textbf{Development Tools}{: Git, GitHub, Linux, REST APIs, WebSockets, Postman, n8n} \\
+     \textbf{Concepts \& Methodologies}{: Object-Oriented Programming, Software Engineering, Agile/Scrum, MVC/MVT, RBAC, Database Design, System Architecture}
+    }}
+ \end{itemize}
+
+
+%-----------CERTIFICATIONS & TRAINING-----------
+\section{Certifications \& Training}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Freelancing} $|$ DigiSkills, Pakistan \hfill 2022 \\
+     \textbf{Search Engine Optimization (SEO)} $|$ DigiSkills, Pakistan \hfill 2022
+    }}
+ \end{itemize}
+
+
+%-----------LANGUAGES-----------
+\section{Languages}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Urdu} — Native \quad $\cdot$ \quad \textbf{English} — Professional Proficiency \quad $\cdot$ \quad \textbf{Punjabi} — Native
+    }}
+ \end{itemize}
+
+
+%-----------EXTRACURRICULAR & LEADERSHIP-----------
+\section{Extracurricular Activities \& Interests}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     Open-source software development $\cdot$ AI/ML self-directed learning $\cdot$ Technical blogging $\cdot$ Community mentoring in web development
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
